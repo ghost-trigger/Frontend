@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /api
+
+# Disallow sensitive paths
+Disallow: /admin
+Disallow: /.env
+Disallow: /private
+
+# Crawl delay (in seconds)
+Crawl-delay: 1
+
+# Specific search engine settings
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0.5
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://aisolver-phi.vercel.app/sitemap.xml
+Sitemap: https://aisolver-1--zainshah11734.replit.app/sitemap.xml

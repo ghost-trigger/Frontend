@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Writer - AI Writing Assistant | Solver AI</title>
+    <link rel="preconnect" href="https://pl28351647.effectivegatecpm.com">
+    <link rel="dns-prefetch" href="//pl28351647.effectivegatecpm.com">
+    <meta name="title" content="Assignment Writer - AI Writing Assistant for Essays & Assignments">
+    <meta name="description" content="Free AI-powered assignment writing assistant. Get help writing essays, reports, research papers, and academic assignments with proper structure and formatting.">
+    <meta name="keywords" content="assignment writer, essay generator, academic writing, research paper help, homework assignment, writing assistant, content generator">
+    <meta name="author" content="Solver AI Team">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://solverai.vercel.app/assignment-writer.html">
+    <meta property="og:title" content="Assignment Writer - AI Writing Assistant">
+    <meta property="og:description" content="Free AI help for writing essays, reports, and academic assignments.">
+    <meta property="og:site_name" content="Solver AI">
+    
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="canonical" href="https://solverai.vercel.app/assignment-writer.html">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C1LZVQRW3Y"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-C1LZVQRW3Y');
+    </script>
+    
+    <script src="config.js"></script>
+    <script src="ads.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Assignment Writer",
+            "description": "Free AI writing assistant for essays and academic assignments"
+        }
+    </script>
+</head>
+
+<body>
+    <div class="overlay" id="overlay"></div>
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <button class="sidebar-close" id="closeSidebarBtn">×</button>
+            <h2>Menu</h2>
+        </div>
+        <div class="sidebar-menu">
+            <div class="menu-section">
+                <div class="menu-section-title">Explore Pages</div>
+                <a href="index.html" class="menu-item">
+                    <span class="menu-item-icon">🏠</span>
+                    <span class="menu-item-text">Home</span>
+                </a>
+                <a href="math-solver.html" class="menu-item">
+                    <span class="menu-item-icon">📐</span>
+                    <span class="menu-item-text">Math Solver</span>
+                </a>
+                <a href="assignment-writer.html" class="menu-item" style="background: rgba(102, 126, 234, 0.1);">
+                    <span class="menu-item-icon">✍️</span>
+                    <span class="menu-item-text">Assignment Writer</span>
+                </a>
+                <a href="study-assistant.html" class="menu-item">
+                    <span class="menu-item-icon">📚</span>
+                    <span class="menu-item-text">Study Assistant</span>
+                </a>
+                <a href="english-urdu.html" class="menu-item">
+                    <span class="menu-item-icon">🌐</span>
+                    <span class="menu-item-text">English & Urdu Support</span>
+                </a>
+                <a href="free-ai.html" class="menu-item">
+                    <span class="menu-item-icon">⭐</span>
+                    <span class="menu-item-text">Free AI</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal" id="comingSoonModal">
+        <div class="modal-content">
+            <div class="modal-icon">🚀</a>
+                <h2 class="modal-title" id="modalTitle">Coming Soon!</h2>
+                <button class="modal-close-btn" id="modalCloseBtn">Got it!</button>
+            </div>
+        </div>
+    </div>
+    <header class="header">
+        <div class="header-content">
+            <div class="header-left">
+                <button class="menu-btn" id="menuBtn">☰</button>
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🎓</span>
+                    <div class="logo-text">
+                        <h1>Solver AI</h1>
+                        <p>Your Smart Study Assistant</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <div class="main-container">
+        <div id="top-ad-banner" class="ad-banner-container">
+            <div id="container-27b82b35aec64441d1670f607d3ba303" class="ad-space"></div>
+        </div>
+        
+        <div class="chat-area" id="chatArea">
+            <div class="welcome-screen" id="welcomeScreen">
+                <h1>Assignment Writer - AI-Powered Essay Help</h1>
+                <p>Get help writing essays, reports, and academic assignments</p>
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">✍️</div>
+                        <h3>Essay Writing</h3>
+                        <p>Structured essays with proper arguments</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📝</div>
+                        <h3>Academic Reports</h3>
+                        <p>Well-formatted research and project reports</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Content Improvement</h3>
+                        <p>Enhance existing assignments</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Instant Generation</h3>
+                        <p>Real-time streaming responses</p>
+                    </div>
+                </div>
+            </div>
+            <div id="messagesContainer"></div>
+        </div>
+        
+        <div id="bottom-ad-banner" class="ad-banner-container">
+            <div id="container-27b82b35aec64441d1670f607d3ba303-bottom" class="ad-space"></div>
+        </div>
+        
+        <div class="input-container">
+            <div class="input-wrapper">
+                <textarea id="questionInput" class="input-textarea" placeholder="Describe your assignment..." rows="1"></textarea>
+                <div class="input-actions">
+                    <button class="action-btn" id="imageBtn" title="Upload Image">📷</button>
+                    <button class="action-btn send-btn" id="sendBtn" title="Send Message">➤</button>
+                    <button class="action-btn stop-btn" id="stopBtn" style="display:none;">⏹</button>
+                </div>
+                <input type="file" id="imageInput" accept="image/*">
+            </div>
+        </div>
+    </div>
+    
+    <script src="config.js"></script>
+    <script src="stream.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

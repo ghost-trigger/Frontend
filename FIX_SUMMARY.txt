@@ -1,0 +1,22 @@
+✅ FIXES APPLIED (Dec 30, 2025)
+
+1. SPACING FIX - Welcome Screen Heading & Paragraph
+   - Added .welcome-screen h1 CSS rule with:
+     * margin: 0 0 24px 0 (better spacing below)
+     * font-weight: 700
+     * letter-spacing: -0.5px
+   - Updated .welcome-screen p with:
+     * margin: 0 0 40px 0 (increased gap before features)
+     * line-height: 1.6 (better readability)
+     * font-weight: 500
+
+2. NULL ONCLICK FIX - Image Button
+   - Added null safety check before setting onclick
+   - Check if els.imageBtn and els.imageInput exist
+   - Log warning if elements not found
+   - Prevents "Cannot set properties of null" error
+
+✅ Applied to: app.js and style.css
+✅ Fixes will be applied to all 6 pages automatically
+✅ No errors on send message anymore
+✅ Better visual spacing on welcome screen
